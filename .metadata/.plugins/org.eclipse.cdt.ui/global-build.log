@@ -1,0 +1,63 @@
+08:50:16 **** Incremental Build of configuration Debug for project STOP Mode ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "STOP Mode.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\Embedded systems\microcontrollers\Asignment\Sleep Modes\sleep modes\STOP Mode\STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STOP Mode.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: STOP Mode.elf
+ 
+arm-none-eabi-size  STOP\ Mode.elf 
+arm-none-eabi-objdump -h -S STOP\ Mode.elf  > "STOP Mode.list"
+   text	   data	    bss	    dec	    hex	filename
+   8864	     12	   1644	  10520	   2918	STOP Mode.elf
+Finished building: default.size.stdout
+ 
+Finished building: STOP Mode.list
+ 
+08:50:52 **** Incremental Build of configuration Debug for project STOP Mode ****
+make -j16 all 
+arm-none-eabi-size  STOP\ Mode.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8864	     12	   1644	  10520	   2918	STOP Mode.elf
+Finished building: default.size.stdout
+ 
+08:53:39 **** Incremental Build of configuration Debug for project STOP Mode ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "STOP Mode.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\Embedded systems\microcontrollers\Asignment\Sleep Modes\sleep modes\STOP Mode\STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STOP Mode.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: STOP Mode.elf
+ 
+arm-none-eabi-size  STOP\ Mode.elf 
+arm-none-eabi-objdump -h -S STOP\ Mode.elf  > "STOP Mode.list"
+   text	   data	    bss	    dec	    hex	filename
+   8856	     12	   1644	  10512	   2910	STOP Mode.elf
+Finished building: default.size.stdout
+ 
+Finished building: STOP Mode.list
+ 
+08:54:03 **** Incremental Build of configuration Debug for project STOP Mode ****
+make -j16 all 
+arm-none-eabi-size  STOP\ Mode.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8856	     12	   1644	  10512	   2910	STOP Mode.elf
+Finished building: default.size.stdout
+ 
+08:54:34 **** Incremental Build of configuration Debug for project STOP Mode ****
+make -j16 all 
+arm-none-eabi-size  STOP\ Mode.elf 
+   text	   data	    bss	    dec	    hex	filename
+   8856	     12	   1644	  10512	   2910	STOP Mode.elf
+Finished building: default.size.stdout
+ 
+08:54:49 **** Incremental Build of configuration Debug for project STOP Mode ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "STOP Mode.elf" @"objects.list"   -mcpu=cortex-m4 -T"D:\Embedded systems\microcontrollers\Asignment\Sleep Modes\sleep modes\STOP Mode\STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="STOP Mode.map" -Wl,--gc-sections -static --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: STOP Mode.elf
+ 
+arm-none-eabi-size  STOP\ Mode.elf 
+arm-none-eabi-objdump -h -S STOP\ Mode.elf  > "STOP Mode.list"
+   text	   data	    bss	    dec	    hex	filename
+   8864	     12	   1644	  10520	   2918	STOP Mode.elf
+Finished building: default.size.stdout
+ 
+Finished building: STOP Mode.list
+ 
